@@ -1208,7 +1208,7 @@ function AlertsPage({ apps, onCard, onUpdateStage }) {
       <div className="page-header">
         <div>
           <div className="page-title">Alerts & Reminders</div>
-          <div className="page-subtitle">Stay on top of deadlines, follow-ups, and bookmarks</div>
+          <div className="page-subtitle">Stay on top of deadlines</div>
         </div>
       </div>
 
